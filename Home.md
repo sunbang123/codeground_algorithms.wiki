@@ -1,1 +1,1 @@
-Welcome to the codeground_algorithms wiki!
+- [Week 1](/sunbang123/sunha_report/wiki/Week-1)
