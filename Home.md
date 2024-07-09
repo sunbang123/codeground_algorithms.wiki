@@ -1,2 +1,2 @@
-- [증강현실안경](/sunbang123/codeground_algorithms/wiki/개미(미완))
+- [증강현실 배달안경](/sunbang123/codeground_algorithms/wiki/증강현실-배달-안경)
 - [개미](/sunbang123/codeground_algorithms/wiki/개미(미완))
